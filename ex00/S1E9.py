@@ -8,7 +8,7 @@ class Character(ABC):
             self.is_alive = is_alive
 
 class Stark(Character):
-    """"""
+    """Inerth class form characters"""
     def __init__(self, first_name, is_alive = True):
             super().__init__(first_name, is_alive)
     def die(self):
